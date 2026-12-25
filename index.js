@@ -119,7 +119,7 @@ bot.on('error', console.log)
 bot.on('end', createBot)
 }
 
-createBot(noob)
+createBot(noobk)
 
 client.login(process.env.TOKEN); //Login bot using token
 

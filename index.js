@@ -23,10 +23,10 @@ setInterval(() => {
 // U CAN ONLY EDIT THIS SECTION!!
 function createBot () {
 const bot = mineflayer.createBot({
-  host: 'TudorRe.aternos.me', 
+  host: 'hackersmp.playmc.world',
   version: false, // U can replace with 1.16.5 for example, remember to use ', = '1.16.5'
   username: 'SG_SHOWRIYA', 
-  port: 37133, 
+  port: 19132, 
   plugins: [AutoAuth],
   AutoAuth: 'bot112022'
 })
@@ -119,7 +119,7 @@ bot.on('error', console.log)
 bot.on('end', createBot)
 }
 
-createBot()
+createBot(noob)
 
 client.login(process.env.TOKEN); //Login bot using token
 
